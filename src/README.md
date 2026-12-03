@@ -29,8 +29,18 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 | Method | Endpoint                                                          | Description                                                         |
 | ------ | ----------------------------------------------------------------- | ------------------------------------------------------------------- |
-| GET    | `/activities`                                                     | Get all activities with their details and current participant count |
+| GET    | `/activities`                                                     | Get all activities with their details and participants              |
 | POST   | `/activities/{activity_name}/signup?email=student@mergington.edu` | Sign up for an activity                                             |
+| DELETE | `/activities/{activity_name}/signup?email=student@mergington.edu` | Unregister a participant from an activity                           |
+
+## Running Tests
+
+From the repository root, install the dependencies and run the test suite:
+
+```
+python -m pip install -r requirements.txt
+python -m pytest -q
+```
 
 ## Data Model
 
